@@ -1,0 +1,9 @@
+# Extra deps for the GPU parts: embeddings + SDXL/IP-Adapter image pipeline
+-r requirements.txt
+torch>=2.3
+sentence-transformers>=3.0
+diffusers>=0.31
+transformers>=4.44
+accelerate>=0.33
+peft>=0.12
+safetensors>=0.4

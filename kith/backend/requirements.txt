@@ -1,0 +1,8 @@
+# Orchestrator API (runs anywhere; CPU is fine if images are generated on a RunPod serverless endpoint)
+fastapi>=0.115
+uvicorn[standard]>=0.30
+httpx>=0.27
+pydantic>=2.7
+numpy>=1.26
+python-multipart>=0.0.9
+pillow>=10.0
